@@ -1,20 +1,21 @@
-# Layer-8 Cognitive Architecture & Sephirot-Based OS Model (White Paper v1.0)
+TRACE (formerly SCOPE) / COS Research Overview
 
-This repository contains the Layer-8 Cognitive Architecture white paper,
-a prototype framework integrating:
+This repository contains research materials related to TRACE (formerly SCOPE) and COS, exploratory frameworks for organizing observations and hypotheses about human and AI cognitive structure.
 
-- hierarchical human cognition (Layer 0–8)
-- Sephirot as functional cognitive OS modules
-- the Keter→Hod Direct Bridge (K-H DB)
-- an AI layer-matching protocol (v0.3)
-- failure mode taxonomy
-- design implications for next-generation AI systems
+The materials in this repository include working hypotheses, draft models, and related papers. They should not be read as established scientific findings, validated clinical tools, or empirically confirmed implementation protocols.
 
-## PDF
-The full paper is available here:
-**Layer8_Sephirot_Model_WhitePaper_v1.0.pdf**
+Included topics
 
-## Summary
-This work proposes a new computational grammar for human cognition,
-enabling high-layer reasoning alignment between AI systems and cognitively atypical users
-who operate with abstraction densities comparable to advanced language models.
+- layered models of human cognition
+- exploratory mappings between human and AI cognitive processes
+- structural hypotheses concerning interpretation, decision-making, transmission, and observation
+- draft design ideas related to AI interaction and safety
+- discussions of failure modes, mismatch, and instability
+
+PDF
+
+The full paper is available here: Layer8_Sephirot_Model_WhitePaper_v1.0.pdf
+
+Summary
+
+This work presents exploratory frameworks for describing cognitive structure in humans and AI. Its purpose is to organize observations, generate structural hypotheses, and support further examination. Some proposed mechanisms, applications, and safety-related ideas remain unverified and are included as research hypotheses rather than established results.
