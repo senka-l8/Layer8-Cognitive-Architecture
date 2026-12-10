@@ -1,0 +1,1 @@
+This folder contains early conceptual materials and historical records preserved for archival purposes. These materials may include speculative ideas and definitions that are no longer adopted in the current TRACE and COS frameworks.
